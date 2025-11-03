@@ -8,6 +8,8 @@
   --primary-dark: #2e7d32;
   --secondary: #8bc34a;
   --accent: #ffc107;
+  --success: #2e7d32;
+  --error: #d32f2f;
   --bg: #f8f9fa;
   --surface: #ffffff;
   --text: #212121;
@@ -33,6 +35,10 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 html,
@@ -399,8 +405,8 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
-  /* background-image: url("../img/farming3.jpg"); */
-  background: url("../img/farming3-min.jpg") center/cover no-repeat;
+  /* background-image: url("../images/farming3.jpg"); */
+  background: url("../images/farming3-min.jpg") center/cover no-repeat;
   z-index: -1;
 }
 
@@ -1096,6 +1102,21 @@ p {
 .contact-form textarea {
   resize: vertical;
   min-height: 120px;
+}
+
+.contact-form .form-feedback {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  min-height: 1.2rem;
+  color: var(--text-light);
+}
+
+.contact-form .form-feedback.success {
+  color: var(--success);
+}
+
+.contact-form .form-feedback.error {
+  color: var(--error);
 }
 
 /* ===========================

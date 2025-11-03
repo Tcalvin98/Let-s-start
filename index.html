@@ -11,15 +11,25 @@
       content="Ikamba Foods LTD - Sustainable mixed farming in Rwanda: dairy, poultry, piggery, honey, livestock feeds & seasonal crops."
     />
 
-    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" href="assets/icons/favicon.ico" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/icons/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/icons/apple-touch-icon.png"
+    />
     <link rel="manifest" href="site.webmanifest" />
 
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="assets/styles/main.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -148,7 +158,7 @@
             <div class="about-image">
               <div class="image-container">
                 <img
-                  src="img/farming2-min.jpg"
+                  src="assets/images/farming2-min.jpg"
                   alt="Ikamba farm operations showing sustainable agricultural practices"
                 />
                 <div class="image-overlay">
@@ -308,7 +318,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/Avocado.webp"
+                  src="assets/images/Avocado.webp"
                   alt="Fresh organic avocados from Ikamba Farms"
                 />
                 <div class="product-overlay">
@@ -334,7 +344,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/watermelon.avif"
+                  src="assets/images/watermelon.avif"
                   alt="Sweet juicy watermelons grown in Rwanda"
                 />
                 <div class="product-overlay">
@@ -360,7 +370,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/chillipeppers.avif"
+                  src="assets/images/chillipeppers.avif"
                   alt="Spicy chili peppers for cooking and processing"
                 />
                 <div class="product-overlay">
@@ -385,7 +395,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/greenbeans.webp"
+                  src="assets/images/greenbeans.webp"
                   alt="Fresh green beans harvested daily"
                 />
                 <div class="product-overlay">
@@ -410,7 +420,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/greenbananas.avif"
+                  src="assets/images/greenbananas.avif"
                   alt="Green bananas for traditional Rwandan dishes"
                 />
                 <div class="product-overlay">
@@ -436,7 +446,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/dairyproducts.webp"
+                  src="assets/images/dairyproducts.webp"
                   alt="Fresh dairy products from our farm"
                 />
                 <div class="product-overlay">
@@ -462,7 +472,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/honey.webp"
+                  src="assets/images/honey.webp"
                   alt="Pure natural honey from our beehives"
                 />
                 <div class="product-overlay">
@@ -488,7 +498,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/pigfeeds.webp"
+                  src="assets/images/pigfeeds.webp"
                   alt="Nutritionally balanced pig feed"
                 />
                 <div class="product-overlay">
@@ -516,7 +526,7 @@
             >
               <div class="product-image">
                 <img
-                  src="img/poultryfeeds.webp"
+                  src="assets/images/poultryfeeds.webp"
                   alt="Premium poultry feed for layers and broilers"
                 />
                 <div class="product-overlay">
@@ -560,7 +570,7 @@
                 <div class="testimonial-author">
                   <div class="author-image">
                     <img
-                      src="img/89.jpg"
+                      src="assets/images/89.jpg"
                       alt="Portrait of Marie Claire, Restaurant Owner"
                     />
                   </div>
@@ -583,7 +593,7 @@
                 <div class="testimonial-author">
                   <div class="author-image">
                     <img
-                      src="img/59.jpg"
+                      src="assets/images/59.jpg"
                       alt="Portrait of Jean Paul, Local Farmer"
                     />
                   </div>
@@ -605,7 +615,7 @@
                 </div>
                 <div class="testimonial-author">
                   <div class="author-image">
-                    <img src="img/16.jpg" alt="Portrait of Grace, Shop Owner" />
+                    <img src="assets/images/16.jpg" alt="Portrait of Grace, Shop Owner" />
                   </div>
                   <div class="author-details">
                     <h4>Grace</h4>
@@ -737,6 +747,12 @@
                 <span>Send Message</span>
                 <i class="fas fa-paper-plane"></i>
               </button>
+              <p
+                class="form-feedback"
+                data-form-feedback
+                role="status"
+                aria-live="polite"
+              ></p>
             </form>
           </div>
         </div>
@@ -827,211 +843,6 @@
     </button>
 
     <!-- ===== JS ===== -->
-    <script>
-      // Loading screen
-      window.addEventListener("load", () => {
-        setTimeout(() => {
-          document.getElementById("loadingScreen").classList.add("fade-out");
-          setTimeout(() => {
-            document.getElementById("loadingScreen").style.display = "none";
-          }, 500);
-        }, 1500);
-      });
-
-      // Menu functionality
-      (function () {
-        const menuToggle = document.getElementById("menuToggle");
-        const sideMenu = document.getElementById("sideMenu");
-        const closeMenu = document.getElementById("closeMenu");
-        const focusableLinks = sideMenu.querySelectorAll("a");
-
-        function openMenu() {
-          sideMenu.classList.add("open");
-          sideMenu.setAttribute("aria-hidden", "false");
-          menuToggle.setAttribute("aria-expanded", "true");
-          // move focus to first link for keyboard users
-          if (focusableLinks.length) focusableLinks[0].focus();
-          document.body.style.overflow = "hidden";
-        }
-
-        function closeMenuFn() {
-          sideMenu.classList.remove("open");
-          sideMenu.setAttribute("aria-hidden", "true");
-          menuToggle.setAttribute("aria-expanded", "false");
-          menuToggle.focus();
-          document.body.style.overflow = "";
-        }
-
-        menuToggle.addEventListener("click", openMenu);
-        closeMenu.addEventListener("click", closeMenuFn);
-
-        // Close menu when a link is clicked (improves mobile UX)
-        sideMenu.addEventListener("click", (e) => {
-          if (e.target.tagName === "A") closeMenuFn();
-        });
-
-        // Close on Escape
-        document.addEventListener("keydown", (e) => {
-          if (e.key === "Escape" && sideMenu.classList.contains("open"))
-            closeMenuFn();
-        });
-      })();
-
-      // Back to top button
-      const backToTopBtn = document.getElementById("backToTop");
-
-      window.addEventListener("scroll", () => {
-        if (window.pageYOffset > 300) {
-          backToTopBtn.classList.add("show");
-        } else {
-          backToTopBtn.classList.remove("show");
-        }
-      });
-
-      backToTopBtn.addEventListener("click", () => {
-        window.scrollTo({
-          top: 0,
-          behavior: "smooth",
-        });
-      });
-
-      // Counter animation for stats
-      function animateCounter() {
-        const counters = document.querySelectorAll(".stat-number");
-        const speed = 200;
-
-        counters.forEach((counter) => {
-          const target = +counter.getAttribute("data-count");
-          const count = +counter.innerText;
-          const increment = Math.ceil(target / speed);
-
-          if (count < target) {
-            counter.innerText = Math.min(count + increment, target);
-            setTimeout(() => animateCounter(counter), 1);
-          }
-        });
-      }
-
-      // Initialize counter animation when in viewport
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              animateCounter();
-              observer.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.5 }
-      );
-
-      // Observe the stats section
-      const statsSections = document.querySelectorAll(
-        ".hero-stats, .impact-stats"
-      );
-      statsSections.forEach((section) => {
-        observer.observe(section);
-      });
-
-      // Product filtering
-      const filterButtons = document.querySelectorAll(".filter-btn");
-      const productCards = document.querySelectorAll(".product-card");
-
-      filterButtons.forEach((button) => {
-        button.addEventListener("click", () => {
-          // Remove active class from all buttons
-          filterButtons.forEach((btn) => btn.classList.remove("active"));
-          // Add active class to clicked button
-          button.classList.add("active");
-
-          const filterValue = button.getAttribute("data-filter");
-
-          productCards.forEach((card) => {
-            if (
-              filterValue === "all" ||
-              card.getAttribute("data-category") === filterValue
-            ) {
-              card.style.display = "block";
-            } else {
-              card.style.display = "none";
-            }
-          });
-        });
-      });
-
-      // Testimonial slider
-      const testimonialSlider = document.querySelector(".testimonial-slider");
-      const testimonialCards = document.querySelectorAll(".testimonial-card");
-      const prevButton = document.querySelector(".control-prev");
-      const nextButton = document.querySelector(".control-next");
-      const dotsContainer = document.querySelector(".testimonial-dots");
-      let currentSlide = 0;
-
-      // Create dots
-      testimonialCards.forEach((_, i) => {
-        const dot = document.createElement("button");
-        dot.classList.add("dot");
-        if (i === 0) dot.classList.add("active");
-        dot.setAttribute("aria-label", `Go to testimonial ${i + 1}`);
-        dot.addEventListener("click", () => goToSlide(i));
-        dotsContainer.appendChild(dot);
-      });
-
-      function goToSlide(n) {
-        testimonialCards.forEach((card) => card.classList.remove("active"));
-        document
-          .querySelectorAll(".dot")
-          .forEach((dot) => dot.classList.remove("active"));
-
-        currentSlide = n;
-        testimonialCards[currentSlide].classList.add("active");
-        document.querySelectorAll(".dot")[currentSlide].classList.add("active");
-      }
-
-      function nextSlide() {
-        goToSlide((currentSlide + 1) % testimonialCards.length);
-      }
-
-      function prevSlide() {
-        goToSlide(
-          (currentSlide - 1 + testimonialCards.length) % testimonialCards.length
-        );
-      }
-
-      prevButton.addEventListener("click", prevSlide);
-      nextButton.addEventListener("click", nextSlide);
-
-      // Auto-advance slides
-      setInterval(nextSlide, 5000);
-
-      // Initialize first slide
-      goToSlide(0);
-
-      // Form validation
-      const contactForm = document.getElementById("contactForm");
-
-      contactForm.addEventListener("submit", (e) => {
-        e.preventDefault();
-
-        // Simple validation
-        const name = document.getElementById("name").value;
-        const email = document.getElementById("email").value;
-        const subject = document.getElementById("subject").value;
-        const message = document.getElementById("message").value;
-
-        if (name && email && subject && message) {
-          // Here you would typically send the form data to a server
-          alert("Thank you for your message! We will get back to you soon.");
-          contactForm.reset();
-        } else {
-          alert("Please fill in all required fields.");
-        }
-      });
-
-      // Set current year
-      const yearEl = document.querySelector(".year");
-      const currentYear = new Date().getFullYear();
-      yearEl.textContent = currentYear;
-    </script>
+    <script type="module" src="assets/scripts/main.js"></script>
   </body>
 </html>

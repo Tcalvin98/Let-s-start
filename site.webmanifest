@@ -1,21 +1,25 @@
 {
-  "name": "MyWebSite",
-  "short_name": "MySite",
+  "name": "Ikamba Foods LTD",
+  "short_name": "Ikamba Foods",
+  "description": "Ikamba Foods LTD offers sustainable mixed farming products across Rwanda, from fresh produce to livestock feeds.",
+  "lang": "en",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#388e3c",
+  "background_color": "#f8f9fa",
   "icons": [
     {
-      "src": "/web-app-manifest-192x192.png",
+      "src": "/assets/icons/web-app-manifest-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/web-app-manifest-512x512.png",
+      "src": "/assets/icons/web-app-manifest-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
-  ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
-  "display": "standalone"
+  ]
 }
