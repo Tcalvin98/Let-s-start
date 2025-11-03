@@ -1,0 +1,10 @@
+# robots.txt for Ikamba Foods LTD
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://ikambafoods.rw/sitemap.xml
+
+# Disallow admin or private areas (if any exist in future)
+# Disallow: /admin/
+# Disallow: /private/

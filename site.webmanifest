@@ -1,6 +1,6 @@
 {
-  "name": "MyWebSite",
-  "short_name": "MySite",
+  "name": "Ikamba Foods LTD - Sustainable Farming in Rwanda",
+  "short_name": "Ikamba Foods",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +15,10 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#388e3c",
   "background_color": "#ffffff",
+  "start_url": "/",
+  "scope": "/",
+  "description": "Leading mixed farming operations in Rwanda: dairy, poultry, piggery, honey, livestock feeds & seasonal crops.",
   "display": "standalone"
 }
